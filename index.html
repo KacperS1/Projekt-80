@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wykaz chorób</title>
+    <style>
+        * {
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        nav,header,footer {
+            background-color: #FF8F00;
+            padding: 10px;
+            text-align: right;
+        }
+        #lewa {
+            width: 50%;
+            height: 400px;
+            background-color: #FFF8E1;
+
+        }
+        #prawa{
+            width: 50%;
+            height: 400px;
+            background-color: #FFECB3;
+        }
+        a {
+            color: #FFECB3;
+            margin-left: 70px;
+            font-size: 180%;
+            text-decoration: none;
+        }
+        a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+        main {
+            display: flex;
+        }
+        div {
+            border: black dashed 1px;
+            padding: 30px;
+            margin-top: 50px;
+            margin-right: 180px;
+            margin-bottom: 0px;
+            margin-left: 50px;
+
+        }
+        img {
+            position: absolute;
+            left: 100px;
+            top: 500px;
+            z-index: 9999;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Informacja o chorobach w Polsce</h1>
+    </header>
+
+    <nav>
+         <a href="https://szpitale.pl/" target="_blank">Szpitale</a>
+         <a href="https://www.przychodnie.pl/" target="_blank">Przychodnie</a>
+         <a href="https://www.nfz.gov.pl/" target="_blank">NFZ</a>
+    </nav>
+
+    <main>
+
+        <section id="lewa">
+            <h2>Choroby zakaźne</h2>
+            <ol>
+                <li>angina</li>
+                <li>COVID-19</li>
+                <li>grypa</li>
+                <li>odra</li>
+                <li>ospa</li>
+                <li>różyczka</li>
+                <li>świnka</li>
+            </ol>
+        </section>
+
+        <section id="prawa">
+            <h2>Objawy chorób</h2>
+            <form>
+                <select id="lista">
+                    <option>angina</option>
+                    <option>ospa</option>
+                    <option>różyczka</option>
+                    <option>grypa</option>
+                    <option>jelitówka</option>
+                    <option>odra</option>
+                    <option>świnka</option>
+                    <option>reumatyzm</option>
+                    <option>cukrzyca</option>
+                    <option>nowotwory</option>
+                    <option>PTSD</option>
+                    <option>POCHP</option>
+                    <option>mukowiscydoza</option>
+                    <option>astma</option>
+                    <option>COVID-19</option>
+                    <option>wścieklizna</option>
+                </select>
+                <input type="button" value="Sprawdź">
+            </form>
+            <div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Stronę opracował:00000000</p>
+        <img src="zdrowia.png"
+    </footer>
+</body>
+</html>
